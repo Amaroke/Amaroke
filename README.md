@@ -17,7 +17,8 @@
 
 <p align="center">
   Java and Spring Boot at work. React, TypeScript and Tailwind CSS on weekends.<br/>
-  Into new technologies and finance.
+  The rest of the time, I manage AI agents that do it all for me.<br/>
+  Into AI-augmented dev, new technologies and finance.
 </p>
 
 <p align="center">
