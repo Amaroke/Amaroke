@@ -17,7 +17,7 @@
 
 <p align="center">
   Java and Spring Boot at work. React, TypeScript and Tailwind CSS on weekends.<br/>
-  The rest of the time, I manage AI agents that do it all for me.<br/>
+  The rest of the time, I manage AI agents that do it all for me, and they like Rust.<br/>
   Into AI-augmented dev, new technologies and finance.
 </p>
 
